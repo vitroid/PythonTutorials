@@ -1,3 +1,6 @@
 {
-    "git.ignoreLimitWarning": true
+    "git.ignoreLimitWarning": true,
+    "cursor.ai.commitMessage.language": "japanese",
+    "cursor.ai.commitMessage.instructions": "コミットメッセージを日本語で生成してください。変更内容を簡潔で分かりやすく説明してください。適切な動詞（追加、修正、削除、更新など）を使用してください。",
+    "cursor.ai.commitMessage.format": "markdown"
 }
